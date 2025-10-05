@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Ghidra project files (may contain original malware binary)
+*.gpr
+*.gpr/
+*.rep
+*.rep/
+*.lock
+*.lock~
+.ghidra/
+*.ghidra/
+malware_analysis/
+infostealer_analysis.gpr
+infostealer_analysis.rep
+infostealer_analysis.lock
+
+# Original malware samples - DO NOT COMMIT
+*.dmg
+*.pkg
+*.app
+malware_sample*
+original_binary*
+
+# Temporary analysis files
+*.tmp
+*.bak
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
